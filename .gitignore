@@ -14,7 +14,6 @@
 *.sln.docstates
 
 # Visual Studio Code
-.vscode/
 .history/
 *.code-workspace
 
@@ -50,3 +49,5 @@ out/
 *.nupkg
 # The packages folder can be ignored because of Package Restore
 **/packages/*
+config.bat
+node_modules
